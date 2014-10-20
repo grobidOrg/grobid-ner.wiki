@@ -8,4 +8,4 @@ Welcome to the Grobid NER wiki!
 
 * [Training Grobid NER and evaluation](https://github.com/kermitt2/grobid-ner/wiki/Training-Grobid-NER-and-evaluation)
 
-* [License and citing Grobid NER](https://github.com/kermitt2/grobid-ner/wiki/Citing-Grobid-NER)
+* [License and citing Grobid NER](https://github.com/kermitt2/grobid-ner/wiki/License-and-citing-Grobid-NER)
