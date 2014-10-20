@@ -1,11 +1,11 @@
 Welcome to the Grobid NER wiki!
 
-* [Installation and build](https://github.com/kermitt2/grobid/wiki/Grobid-NER-installation-and-build)
+* [Installation and build](https://github.com/kermitt2/grobid-ner/wiki/Grobid-NER-installation-and-build)
 
-* [Using Grobid NER](https://github.com/kermitt2/grobid/wiki/Using-Grobid-NER)
+* [Using Grobid NER](https://github.com/kermitt2/grobid-ner/wiki/Using-Grobid-NER)
 
 * [Grobid NER classes and senses](https://github.com/kermitt2/grobid-ner/wiki/Grobid-NER-classes-and-senses)
 
-* [Training Grobid NER and evaluation](https://github.com/kermitt2/grobid/wiki/Training-Grobid-NER-and-evaluation)
+* [Training Grobid NER and evaluation](https://github.com/kermitt2/grobid-ner/wiki/Training-Grobid-NER-and-evaluation)
 
-* [License and citing Grobid NER](https://github.com/kermitt2/grobid/wiki/Citing-Grobid-NER)
+* [License and citing Grobid NER](https://github.com/kermitt2/grobid-ner/wiki/Citing-Grobid-NER)
