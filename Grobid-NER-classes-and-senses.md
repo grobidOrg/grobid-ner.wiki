@@ -12,7 +12,7 @@ The following table describes the 26 named entity classes produced by the model.
 | PERSON_TYPE | person type or role classified according to group membership | _African-American_, _Asian_ |
 | TITLE | personal title or honorific | _Mr._, _Dr._, _General_ |
 | LOCATION | physical location | _Los Angeles_ |
-| ORGANISATION | organized group of people | _Alcoholics Anonymous_, the _Axis_ | 
+| ORGANISATION | organized group of people | _Alcoholics Anonymous_ | 
 | EVENT | event | _World War 2_, _Battle of France_ |
 | ARTIFACT | human-made object | _FIAT 634_ |
 | ACRONYM | acronym | _SAME_ (Sequence As Mode-No Existing), _NORM_ (Naturally Occurring Radioactive Material)|
