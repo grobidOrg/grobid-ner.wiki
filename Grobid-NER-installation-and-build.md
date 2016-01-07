@@ -29,9 +29,11 @@ Or download directly the zip file:
 Grobid NER is actually a sub-project of Grobid. Although Grobid NER will be merged with Grobid in the future, at this point the Grobid NER sub-module simply need to added manually. In the main directory of Grobid NER: 
 
 > cp -r grobid-ner /path/to/grobid/
+
 > cp -r grobid-home/models/* /path/to/grobid/grobid-home/
 
 Then build the Grobid NER subproject:
 
 > cd /path/to/grobid/grobid-ner
+
 > mvn clean install
